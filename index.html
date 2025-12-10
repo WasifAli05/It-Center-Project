@@ -359,19 +359,18 @@
       </div>
 
      <div class="col-lg-6">
-  <!-- Location Map for KFC Rahim Yar Khan -->
-<div class="container py-5">
-  <h2 class="mb-4 text-center">Our Location</h2>
-  <div class="ratio ratio-16x9">
-    <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.000000000!2d70.408000!3d28.420600!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393eb5f0f0000000%3A0xabcdef1234567890!2sKFC%20Canal%20Road%2C%20Rahim%20Yar%20Khan!5e0!3m2!1sen!2s!4v1700000000000" 
-      style="border:0;" 
-      allowfullscreen="" 
-      loading="lazy" 
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <div class="h-100 rounded overflow-hidden shadow">
+    <iframe
+      id="userMap"
+       src="https://www.google.com/maps?q=28.4202,70.2959&z=13&output=embed"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
   </div>
-</div>
-
 </div>
 
     </div>
@@ -445,16 +444,15 @@
     crossorigin="anonymous"></script>
     <script>
   var swiper = new Swiper(".mySwiper", {
-    slidesPerView: 3,         
+    slidesPerView: 3,      
     spaceBetween: 30,
-    slidesPerGroup: 1,     
+    slidesPerGroup: 1,       
     loop: true,
      autoplay: {
-      delay: 3000, 
+      delay: 2500, 
       disableOnInteraction: false, 
     },
     breakpoints: {
-      // Responsive
       0: {
         slidesPerView: 1,
       },
@@ -481,7 +479,7 @@
     msgBox.className = "";
 
     if (!name || !email || !message) {
-      msgBox.innerHTML = "⚠️ Please fill in all fields.";
+      msgBox.innerHTML = "Please fill in all fields.";
       msgBox.className = "text-danger fw-bold";
       return;
     }
