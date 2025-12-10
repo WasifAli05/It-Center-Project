@@ -1,0 +1,433 @@
+    body {
+      padding: 0;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .m1 {
+      position: absolute;
+      right: 300px;
+      top: 31px;
+      font-size: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .m1 {
+        position: relative;
+        right: auto;
+        top: auto;
+      }
+    }
+
+    .navbar-brand {
+      color: aliceblue;
+    }
+
+    .navbar-brand:hover {
+      color: #5d8ed8 !important;
+      text-decoration: none;
+    }
+
+    .navbar {
+      background-color: #212529 !important;
+    }
+
+    .navbar-nav .nav-link {
+      color: white !important;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #6b9ce6 !important;
+    }
+
+
+
+    .icons i {
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .icons i:hover {
+      color: #0d6efd;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    .m4 {
+      background-image: url(https://th.bing.com/th/id/R.fbe7ce21a8ac2c40039fa0a84f50ca83?rik=tgTA%2b7ue5QXsQg&pid=ImgRaw&r=0);
+
+      background-size: 1600px;
+      height: 600px;
+      background-repeat: no-repeat;
+    }
+
+    .m3 {
+      margin-left: 250px;
+      padding:
+        12px;
+      border: none;
+      border-radius: 30px;
+      font-size: 19px;
+    }
+
+    .m3:hover {
+      background-color: #252525;
+      color: #edf0f4;
+    }
+
+    /* For tablets and smaller laptops (max-width: 991px) */
+    @media (max-width: 991px) {
+      .m4 {
+        background-size: cover;
+        background-position: center;
+        height: 600px;
+      }
+
+      .m3 {
+        margin-left: 100px;
+        font-size: 16px;
+        padding: 10px;
+      }
+
+      .title {
+        padding-left: 100px !important;
+        font-size: 2rem !important;
+      }
+
+      .disce {
+        padding-left: 80px !important;
+        font-size: 0.9rem !important;
+      }
+    }
+
+    /* For mobile screens (max-width: 576px) */
+    @media (max-width: 576px) {
+      .m4 {
+        background-size: cover;
+        background-position: center;
+        height: 500px;
+        text-align: left;
+      }
+
+      .title {
+        padding-left: 0px !important;
+        padding-top: 40px !important;
+        font-size: 1.8rem !important;
+      }
+
+      .disce {
+        padding-left: 0px !important;
+        font-size: 0.8rem !important;
+      }
+
+      .m3 {
+        margin-left: 0px;
+        font-size: 15px;
+        padding: 10px 20px;
+      }
+    }
+    .m2{
+      width: 650px;
+      height: 350px;
+    }
+    .about-section{
+      padding-bottom: 50px;
+  padding-top: 150px;
+}
+    
+  .about-section h1 {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .about-section p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  
+  
+  .card-course {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    transition: transform 0.5s ease, box-shadow 0.2s ease;
+    background-color: #fff;
+  }
+
+  .card-course:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+  }
+
+  .card-course .card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .card-course h5 {
+    font-weight: 600;
+    color: #212529;
+  }
+
+  .card-course .subtitle {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 10px;
+  }
+
+  .card-course .card-text {
+    flex-grow: 1;
+    font-size: 0.95rem;
+    color: #495057;
+  }
+
+  .card-course .info-line {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: #333;
+  }
+
+  .card-course .info-line i {
+    color: #0d6efd;
+    margin-right: 6px;
+  }
+
+  .card-course .discount {
+    font-size: 0.85rem;
+    color: #198754;
+    font-weight: 500;
+  }
+
+  .btn-details {
+    margin-top: 15px;
+    width: 100%;
+    font-weight: 500;
+  }
+.slider-container {
+  width: 300px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.3s ease-in-out;
+}
+
+.slide {
+  min-width: 300px;
+  text-align: center;
+  padding: 40px 0;
+  background-color: #f0f0f0;
+  border-right: 1px solid #ccc;
+}
+
+.controls {
+  margin-top: 10px;
+  text-align: center;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+}
+
+.c1{
+  width: 300px;
+  height: 300px;
+ border-radius: 10px;
+}
+
+.c3 {
+  position: relative;
+  bottom: 100px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+.swiper-slide:hover .c3 {
+  opacity: 1;
+  color: #1de394;
+  font-size: 40px;
+}
+
+.testimonial-item {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.testimonial-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.v4 {
+  background-color: #a8b7c6;
+  transition: background-color 0.3s ease;
+}
+
+.v4:hover {
+  background-color: rgb(255, 255, 255);
+}
+.v4 h2,
+.v4 p,
+.v4 i {
+  transition: transform 0.3s ease;
+}
+
+.v4:hover h2,
+.v4:hover p,
+.v4:hover i {
+  transform: scale(1.1);
+}
+@media (max-width: 576px) {
+  .card {
+    width: 110% !important;
+    margin: 0 auto; 
+  }
+
+  .card-body.v4 {
+    text-align: center; 
+    padding: 1rem; 
+  }
+
+  .card-body.v4 i {
+    padding-left: 0 !important;
+    padding-top: 0.5rem;
+    display: block;
+    margin: 0 auto 1rem; 
+  }
+
+  .card-body.v4 h2 {
+    font-size: 1.25rem;
+  }
+
+  .card-body.v4 p {
+    font-size: 0.95rem;
+  }
+}
+
+
+
+.div{
+
+  text-align: center;
+  margin-top: 8px;
+  padding: 10px 0px 10px 0px;
+  border-top: 9px solid black;
+  border-bottom: 9px solid black;
+}
+
+ .teacher-card {
+    border: none !important;            
+    border-radius: 15px;               
+    overflow: hidden;                  
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+  }
+
+  .teacher-card:hover {
+    transform: translateY(-5px);       
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  }
+
+  .teacher-card img {
+    height: 250px;
+    object-fit: cover;              
+  }
+
+  .teacher-info {
+    text-align: center;
+    padding: 12px 5px;
+  }
+
+  .teacher-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .teacher-role {
+    font-size: 14px;
+    margin: 0;
+    color: #777;
+  }
+
+  .progress-circle {
+  width: 120px;
+  height: 120px;
+  border: 6px solid #ddd;
+  border-top-color: #1e88e5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: auto;
+  transition: border-top-color 0.3s;
+}
+
+.spin {
+  animation: rotate 1.5s linear infinite;
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+.div {
+    height: 250px;
+    background: linear-gradient(135deg, rgba(177, 193, 207, 0.8), rgba(190, 182, 205, 0.8)),
+                url('https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+    .contact-card {
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      background-color: #fff;
+      padding: 30px;
+      transition: all 0.3s ease;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    .form-control:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 0 0.2rem rgba(13,110,253,.25);
+    }
